@@ -737,39 +737,70 @@ body {
 
 @media (max-width: 640px) {
     .glass-header {
-        padding: 16px 20px;
+        padding: 16px;
     }
 
     .glass-header h1 {
-        font-size: 1.6rem;
+        font-size: 1.4rem;
+    }
+
+    .glass-header p {
+        font-size: 0.75rem;
+        letter-spacing: 1px;
     }
 
     .container {
         padding: 12px;
     }
 
+    .sidebar {
+        padding: 12px;
+    }
+
     .controls {
         flex-direction: column;
+        padding: 12px;
+        gap: 12px;
     }
 
     #search-bar {
         min-width: 100%;
+        width: 100%;
     }
 
     .filters {
         width: 100%;
         justify-content: center;
         flex-wrap: wrap;
+        gap: 6px;
+    }
+
+    .filter-btn {
+        flex: 1 1 calc(50% - 6px);
+        padding: 8px 10px;
+        font-size: 0.75rem;
+        text-align: center;
     }
 
     .question-header {
+        padding: 14px 16px;
         flex-wrap: wrap;
         gap: 8px;
+    }
+
+    .q-text {
+        font-size: 0.95rem;
+        word-break: break-word;
     }
 
     .q-badges {
         order: 3;
         width: 100%;
+        flex-wrap: wrap;
+    }
+
+    .answer-content {
+        padding: 0 16px 16px;
     }
 
     .stats-bar {
@@ -777,12 +808,17 @@ body {
     }
 
     .stat-card {
-        min-width: 80px;
+        flex: 1 1 calc(50% - 8px);
+        min-width: calc(50% - 8px);
         padding: 10px;
     }
 
     .stat-number {
         font-size: 1.4rem;
+    }
+
+    .topic-section-info h2 {
+        font-size: 1.2rem;
     }
 }
 
